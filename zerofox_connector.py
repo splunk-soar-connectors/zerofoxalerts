@@ -27,7 +27,6 @@ from phantom.base_connector import BaseConnector
 
 from zerofox_consts import ZEROFOX_API_URL
 
-
 ALLOWED_ALERT_ACTIONS = {"close", "escalate", "request_takedown", "mark_not_helpful"}
 
 
