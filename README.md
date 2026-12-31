@@ -4,7 +4,7 @@ Publisher: ZeroFox <br>
 Connector Version: 3.6.6 <br>
 Product Vendor: ZeroFox <br>
 Product Name: ZeroFox <br>
-Minimum Product Version: 6.1.1
+Minimum Product Version: 7.0.0
 
 ZeroFox Alerts for Splunk SOAR
 

@@ -7,7 +7,7 @@
     "logo": "logo_zerofox.svg",
     "logo_dark": "logo_zerofox_dark.svg",
     "product_name": "ZeroFox",
-    "python_version": "3.9, 3.13",
+    "python_version": "3.13",
     "product_version_regex": ".*",
     "publisher": "ZeroFox",
     "contributors": [
@@ -26,7 +26,7 @@
     "utctime_updated": "2026-11-13T15:43:30.959199Z",
     "package_name": "phantom_zerofox",
     "main_module": "zerofox_connector.py",
-    "min_phantom_version": "6.1.1",
+    "min_phantom_version": "7.0.0",
     "fips_compliant": false,
     "app_wizard_version": "1.0.0",
     "pip_dependencies": {
@@ -584,9 +584,6 @@
             "versions": "EQ(*)"
         }
     ],
-    "pip39_dependencies": {
-        "wheel": []
-    },
     "pip313_dependencies": {
         "wheel": []
     }
