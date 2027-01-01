@@ -1,4 +1,4 @@
-# File: zerofox_connector.py
+# This source file is zerofox_connector.py.
 #
 # Copyright (c) ZeroFox, 2024-2026
 #

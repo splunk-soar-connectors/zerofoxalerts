@@ -1,4 +1,4 @@
-# File: zerofox_consts.py
+# This source file is zerofox_consts.py.
 #
 # Copyright (c) ZeroFox, 2024-2026
 #
