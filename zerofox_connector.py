@@ -263,7 +263,7 @@ class ZerofoxAlertsConnector(BaseConnector):
             split_lines = error_text.split("\n")
             split_lines = [x.strip() for x in split_lines if x.strip()]
             error_text = "\n".join(split_lines)
-        except:
+        except BaseException:
             error_text = "Cannot parse error details"
 
         message = f"Status Code: {status_code}. Data from server:\n{error_text}\n"
@@ -493,7 +493,7 @@ class ZerofoxAlertsConnector(BaseConnector):
             try:
                 last_checked_alert_time = self._state["last_polled"]
                 last_checked_alert_time = datetime.fromisoformat(last_checked_alert_time)
-            except:
+            except BaseException:
                 last_checked_alert_time = interval_startdate
 
             self.debug_print(f"last_checked_alert_time: {last_checked_alert_time}")
